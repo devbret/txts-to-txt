@@ -16,10 +16,10 @@ authors = [{ name = "Bret Bernhoft" }]
 Homepage = "https://github.com/devbret/txts-to-txt"
 
 [project.scripts]
-txts-to-txt = "app:main"
+txts-to-txt = "txts_to_txt.cli:main"
 
 [tool.setuptools]
-py-modules = ["app"]
+packages = ["txts_to_txt"]
 
 [tool.ruff]
 line-length = 100
